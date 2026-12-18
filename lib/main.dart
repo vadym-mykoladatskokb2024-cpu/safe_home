@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-void main() => runApp(const MaterialApp(home: Scaffold()));
+void main() => runApp(const SafeHomeApp());
 
 class SafeHomeApp extends StatelessWidget {
   const SafeHomeApp({super.key});
